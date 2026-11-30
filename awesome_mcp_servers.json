@@ -1600,7 +1600,7 @@
     ],
     "is_official": false,
     "is_open_source": true,
-    "star_count": 2760
+    "star_count": 2759
   },
   {
     "name": "MikeyPetrillo/Agent402",
@@ -6981,7 +6981,7 @@
     "platforms": [],
     "is_official": false,
     "is_open_source": true,
-    "star_count": 39598
+    "star_count": 39596
   },
   {
     "name": "Agent360dk/browser-mcp",
@@ -43976,6 +43976,21 @@
     ],
     "platforms": [],
     "is_official": true,
+    "is_open_source": true
+  },
+  {
+    "name": "tradermarketcap/tradermarketcap-open",
+    "url": "https://github.com/tradermarketcap/tradermarketcap-open",
+    "description": "Free, no-key crypto market data for 630+ coins from 13,000+ exchange markets: prices, market caps, volume and rankings, where every circulating supply is read from the coin's own chain and every number links to its source. Remote at https://tradermarketcap.com/mcp or via a stdio bridge.",
+    "category": "Finance & Fintech",
+    "languages": [
+      "TypeScript"
+    ],
+    "scopes": [
+      "Cloud"
+    ],
+    "platforms": [],
+    "is_official": false,
     "is_open_source": true
   },
   {
@@ -82904,7 +82919,7 @@
     "platforms": [],
     "is_official": false,
     "is_open_source": true,
-    "star_count": 5823
+    "star_count": 5821
   },
   {
     "name": "KS-GEN-AI/confluence-mcp-server",
