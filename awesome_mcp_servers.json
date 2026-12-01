@@ -1600,7 +1600,7 @@
     ],
     "is_official": false,
     "is_open_source": true,
-    "star_count": 2759
+    "star_count": 2758
   },
   {
     "name": "MikeyPetrillo/Agent402",
@@ -6981,7 +6981,7 @@
     "platforms": [],
     "is_official": false,
     "is_open_source": true,
-    "star_count": 39596
+    "star_count": 39593
   },
   {
     "name": "Agent360dk/browser-mcp",
@@ -60470,6 +60470,24 @@
     "is_open_source": true
   },
   {
+    "name": "editin-labs/editin-record",
+    "url": "https://github.com/editin-labs/editin-record",
+    "description": "Open-source AI screen recorder: agents record 60 fps web demos with auto-zoom and 9:16 exports.",
+    "category": "Multimedia Process",
+    "languages": [
+      "TypeScript"
+    ],
+    "scopes": [
+      "Local"
+    ],
+    "platforms": [
+      "macOS",
+      "Linux"
+    ],
+    "is_official": false,
+    "is_open_source": true
+  },
+  {
     "name": "editmamei/editmamei",
     "url": "https://github.com/editmamei/editmamei",
     "description": "Natural-language interface for Adobe Photoshop that plans edits and executes them with native Photoshop tools rather than generative AI.",
@@ -70827,7 +70845,8 @@
     ],
     "platforms": [],
     "is_official": false,
-    "is_open_source": true
+    "is_open_source": true,
+    "star_count": 3
   },
   {
     "name": "dnsdoctor/claude-plugin",
@@ -82919,7 +82938,7 @@
     "platforms": [],
     "is_official": false,
     "is_open_source": true,
-    "star_count": 5821
+    "star_count": 5822
   },
   {
     "name": "KS-GEN-AI/confluence-mcp-server",
