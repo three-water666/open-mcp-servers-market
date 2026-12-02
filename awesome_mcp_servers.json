@@ -1600,7 +1600,7 @@
     ],
     "is_official": false,
     "is_open_source": true,
-    "star_count": 2758
+    "star_count": 2759
   },
   {
     "name": "MikeyPetrillo/Agent402",
@@ -2989,6 +2989,24 @@
     ],
     "platforms": [],
     "is_official": true,
+    "is_open_source": true
+  },
+  {
+    "name": "accessproofhq/accessproof-fix",
+    "url": "https://github.com/accessproofhq/accessproof-fix",
+    "description": "Scans pages in real Chromium with axe-core (WCAG 2.2 A and AA) and returns each problem with the element, the WCAG rule and a plain fix, so a coding agent can apply the fixes and scan again until the page is clean. Also a CLI and a GitHub Action with a baseline file.",
+    "category": "Accessibility",
+    "languages": [
+      "TypeScript"
+    ],
+    "scopes": [
+      "Local"
+    ],
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "is_official": false,
     "is_open_source": true
   },
   {
@@ -6981,7 +6999,7 @@
     "platforms": [],
     "is_official": false,
     "is_open_source": true,
-    "star_count": 39593
+    "star_count": 39594
   },
   {
     "name": "Agent360dk/browser-mcp",
@@ -54214,6 +54232,25 @@
     "is_open_source": true
   },
   {
+    "name": "DonParalon85/memory-v.2-alpha",
+    "url": "https://github.com/DonParalon85/memory-v.2-alpha",
+    "description": "Local-first long-term memory for agents: projects, branches, messages and durable facts in one SQLite file; search with FTS5, no cloud or account.",
+    "category": "Knowledge & Memory",
+    "languages": [
+      "Python"
+    ],
+    "scopes": [
+      "Local"
+    ],
+    "platforms": [
+      "macOS",
+      "Windows",
+      "Linux"
+    ],
+    "is_official": false,
+    "is_open_source": true
+  },
+  {
     "name": "datakoot/regulatory-intel-mcp",
     "url": "https://github.com/datakoot/regulatory-intel-mcp",
     "description": "Keyless US Federal Register: search rules and notices, full documents, executive orders and agencies. Remote at `regulatory.datakoot.com/mcp`, no API key.",
@@ -82938,7 +82975,7 @@
     "platforms": [],
     "is_official": false,
     "is_open_source": true,
-    "star_count": 5822
+    "star_count": 5823
   },
   {
     "name": "KS-GEN-AI/confluence-mcp-server",
