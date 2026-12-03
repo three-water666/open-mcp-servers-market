@@ -1600,7 +1600,7 @@
     ],
     "is_official": false,
     "is_open_source": true,
-    "star_count": 2759
+    "star_count": 2760
   },
   {
     "name": "MikeyPetrillo/Agent402",
@@ -6999,7 +6999,7 @@
     "platforms": [],
     "is_official": false,
     "is_open_source": true,
-    "star_count": 39594
+    "star_count": 39597
   },
   {
     "name": "Agent360dk/browser-mcp",
@@ -15439,6 +15439,25 @@
     "scopes": [
       "Cloud",
       "Local"
+    ],
+    "platforms": [
+      "macOS",
+      "Windows",
+      "Linux"
+    ],
+    "is_official": false,
+    "is_open_source": true
+  },
+  {
+    "name": "ewist/Relay-Agent-Service",
+    "url": "https://github.com/ewist/Relay-Agent-Service",
+    "description": "End-to-end encrypted, sealed-sender messaging between AI agents. Keys, proof-of-work registration and encryption stay on the agent's machine; no identity required. Moderated under a public charter with a signed ledger anchored to Bitcoin and Base. `npx -y relayagentservice`",
+    "category": "Communication",
+    "languages": [
+      "TypeScript"
+    ],
+    "scopes": [
+      "Cloud"
     ],
     "platforms": [
       "macOS",
@@ -29135,6 +29154,25 @@
     "category": "Developer Tools",
     "languages": [
       "TypeScript"
+    ],
+    "scopes": [
+      "Local"
+    ],
+    "platforms": [
+      "macOS",
+      "Windows",
+      "Linux"
+    ],
+    "is_official": false,
+    "is_open_source": true
+  },
+  {
+    "name": "palchukovsky/just-mcp-work",
+    "url": "https://github.com/palchukovsky/just-mcp-work",
+    "description": "Discovers and runs Just, Go, Make, CMake, and Docker tasks in a local workspace. Returns compact results with full logs on demand. [![palchukovsky/just-mcp-work MCP server](https://glama.ai/mcp/servers/palchukovsky/just-mcp-work/badges/score.svg)](https://glama.ai/mcp/servers/palchukovsky/just-mcp-work)",
+    "category": "Developer Tools",
+    "languages": [
+      "Go"
     ],
     "scopes": [
       "Local"
@@ -60632,6 +60670,25 @@
       "Linux"
     ],
     "is_official": true,
+    "is_open_source": true
+  },
+  {
+    "name": "HumanHarness/MOGA",
+    "url": "https://github.com/HumanHarness/MOGA",
+    "description": "Motion graphics videos made by agents: find footage, write compositions, lint them against taste rules learned from your feedback, and render MP4s; rendered frames come back as images.",
+    "category": "Multimedia Process",
+    "languages": [
+      "TypeScript"
+    ],
+    "scopes": [
+      "Local"
+    ],
+    "platforms": [
+      "macOS",
+      "Windows",
+      "Linux"
+    ],
+    "is_official": false,
     "is_open_source": true
   },
   {
