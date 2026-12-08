@@ -1600,7 +1600,7 @@
     ],
     "is_official": false,
     "is_open_source": true,
-    "star_count": 2759
+    "star_count": 2760
   },
   {
     "name": "MikeyPetrillo/Agent402",
@@ -4082,6 +4082,24 @@
       "Linux"
     ],
     "is_official": false,
+    "is_open_source": true
+  },
+  {
+    "name": "HIIIOCG/Yugodo-Live",
+    "url": "https://github.com/HIIIOCG/Yugodo-Live",
+    "description": "Drive a real-time 3D VRM avatar window for VTuber streaming: switch characters, move the camera and key light, take a screenshot to check the result, and undo any change. Spout output for OBS.",
+    "category": "Art & Culture",
+    "languages": [
+      "Rust"
+    ],
+    "scopes": [
+      "Local"
+    ],
+    "platforms": [
+      "macOS",
+      "Windows"
+    ],
+    "is_official": true,
     "is_open_source": true
   },
   {
@@ -6636,6 +6654,26 @@
     ],
     "platforms": [
       "macOS",
+      "Linux"
+    ],
+    "is_official": false,
+    "is_open_source": true
+  },
+  {
+    "name": "RohanRajesh55/MediSense-AI",
+    "url": "https://github.com/RohanRajesh55/MediSense-AI",
+    "description": "Clinical medication safety, OpenFDA drug labels & FAERS reaction signals, ClinicalTrials.gov v2 studies, PubMed citations, deterministic negation-aware red-flag screening, and citation verification (zero-LLM, MIT).",
+    "category": "Biology, Medicine and Bioinformatics",
+    "languages": [
+      "Python"
+    ],
+    "scopes": [
+      "Cloud",
+      "Local"
+    ],
+    "platforms": [
+      "macOS",
+      "Windows",
       "Linux"
     ],
     "is_official": false,
@@ -20622,7 +20660,7 @@
     "platforms": [],
     "is_official": false,
     "is_open_source": true,
-    "star_count": 303
+    "star_count": 302
   },
   {
     "name": "sqemo/sqemo-mcp",
@@ -42492,7 +42530,8 @@
       "Linux"
     ],
     "is_official": false,
-    "is_open_source": true
+    "is_open_source": true,
+    "star_count": 0
   },
   {
     "name": "mission69b/t2000",
