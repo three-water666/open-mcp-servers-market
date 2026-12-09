@@ -2670,6 +2670,26 @@
     "is_open_source": true
   },
   {
+    "name": "armanalabsai/arlcoin.io",
+    "url": "https://github.com/armanalabsai/arlcoin.io/tree/main/packages/mcp",
+    "description": "ARL Protocol: escrow for AI agent jobs on Base, where staked validators re-run the work and sign the verdict. Read agent scores, job audit trails and validators, and prepare unsigned job transactions; also hosted at arlcoin.io/mcp.",
+    "category": "Agreements & Coordination",
+    "languages": [
+      "TypeScript"
+    ],
+    "scopes": [
+      "Cloud",
+      "Local"
+    ],
+    "platforms": [
+      "macOS",
+      "Windows",
+      "Linux"
+    ],
+    "is_official": true,
+    "is_open_source": true
+  },
+  {
     "name": "BrightbeamAI/chap",
     "url": "https://github.com/BrightbeamAI/chap",
     "description": "CHAP Coordinator for auditable human-agent collaboration: approvals, overrides, handoffs, escalations and hash-linked evidence.",
@@ -7037,7 +7057,7 @@
     "platforms": [],
     "is_official": false,
     "is_open_source": true,
-    "star_count": 39610
+    "star_count": 39612
   },
   {
     "name": "Agent360dk/browser-mcp",
@@ -18278,6 +18298,25 @@
     "is_open_source": true
   },
   {
+    "name": "cipherandrowhq/vernot-protocol",
+    "url": "https://github.com/cipherandrowhq/vernot-protocol/tree/main/kit/vernot-mcp",
+    "description": "Post-quantum signing and encryption for agent messages: sign with ML-DSA-44 (FIPS 204), encrypt with X-Wing, and refuse tampered, stale or replayed messages. Keys stay local; no network calls.",
+    "category": "Cryptography",
+    "languages": [
+      "TypeScript"
+    ],
+    "scopes": [
+      "Local"
+    ],
+    "platforms": [
+      "macOS",
+      "Windows",
+      "Linux"
+    ],
+    "is_official": true,
+    "is_open_source": true
+  },
+  {
     "name": "Aleksey-Panf/b2b-enrichment-mcp",
     "url": "https://github.com/Aleksey-Panf/b2b-enrichment-mcp",
     "description": "B2B lead enrichment via Hunter.io and Apollo: email discovery, domain search, company data and contact verification.",
@@ -21276,6 +21315,25 @@
       "Local"
     ],
     "platforms": [],
+    "is_official": false,
+    "is_open_source": true
+  },
+  {
+    "name": "arvindrk/us-gov-public-data",
+    "url": "https://github.com/arvindrk/us-gov-public-data",
+    "description": "350+ tools over 40+ U.S. government data APIs: Treasury, FRED, BLS, BEA, Census, Congress, SEC, FDA, CDC, EPA, USAspending and more. Free hosted server at `https://mcp.us-public-data.org/mcp` (no keys), or self-host with your own keys.",
+    "category": "Data Platforms",
+    "languages": [
+      "TypeScript"
+    ],
+    "scopes": [
+      "Cloud"
+    ],
+    "platforms": [
+      "macOS",
+      "Windows",
+      "Linux"
+    ],
     "is_official": false,
     "is_open_source": true
   },
@@ -39026,7 +39084,8 @@
     ],
     "platforms": [],
     "is_official": false,
-    "is_open_source": true
+    "is_open_source": true,
+    "star_count": 0
   },
   {
     "name": "Cyberweasel777/botindex-mcp-server",
@@ -83072,7 +83131,7 @@
     "platforms": [],
     "is_official": false,
     "is_open_source": true,
-    "star_count": 5825
+    "star_count": 5826
   },
   {
     "name": "KS-GEN-AI/confluence-mcp-server",
