@@ -1802,6 +1802,21 @@
     "is_open_source": true
   },
   {
+    "name": "pandaGaume/mcp-broker",
+    "url": "https://github.com/pandaGaume/mcp-broker",
+    "description": "One MCP endpoint for many MCP servers: providers publish into named slots, with identity, authorization, and audit in one place.",
+    "category": "Aggregators",
+    "languages": [
+      "TypeScript"
+    ],
+    "scopes": [
+      "Local"
+    ],
+    "platforms": [],
+    "is_official": false,
+    "is_open_source": true
+  },
+  {
     "name": "particlefuture/MCPDiscovery",
     "url": "https://github.com/particlefuture/1mcpserver",
     "description": "Automatically discover and configure MCP servers on your local machine.",
@@ -7057,7 +7072,7 @@
     "platforms": [],
     "is_official": false,
     "is_open_source": true,
-    "star_count": 39612
+    "star_count": 39609
   },
   {
     "name": "Agent360dk/browser-mcp",
