@@ -7072,7 +7072,7 @@
     "platforms": [],
     "is_official": false,
     "is_open_source": true,
-    "star_count": 39611
+    "star_count": 39603
   },
   {
     "name": "Agent360dk/browser-mcp",
@@ -64318,6 +64318,25 @@
     "is_open_source": true
   },
   {
+    "name": "shadow1x88/doc2schema",
+    "url": "https://github.com/shadow1x88/doc2schema",
+    "description": "Extract schema-valid JSON from messy documents with per-field confidence and source citations; absent fields return null instead of being invented.",
+    "category": "Search & Data Extraction",
+    "languages": [
+      "Python"
+    ],
+    "scopes": [
+      "Local"
+    ],
+    "platforms": [
+      "macOS",
+      "Windows",
+      "Linux"
+    ],
+    "is_official": false,
+    "is_open_source": true
+  },
+  {
     "name": "wdfdaivd/skilltide-mcp",
     "url": "https://github.com/wdfdaivd/skilltide-mcp",
     "description": "Search 7,627 MCP servers, agent skills and 1,675 AI tools by what you are trying to do; read-only, every entry links back to its source.",
@@ -83146,7 +83165,7 @@
     "platforms": [],
     "is_official": false,
     "is_open_source": true,
-    "star_count": 5826
+    "star_count": 5825
   },
   {
     "name": "KS-GEN-AI/confluence-mcp-server",
