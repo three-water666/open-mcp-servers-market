@@ -1600,7 +1600,7 @@
     ],
     "is_official": false,
     "is_open_source": true,
-    "star_count": 2760
+    "star_count": 2761
   },
   {
     "name": "MikeyPetrillo/Agent402",
@@ -7072,7 +7072,7 @@
     "platforms": [],
     "is_official": false,
     "is_open_source": true,
-    "star_count": 39603
+    "star_count": 39597
   },
   {
     "name": "Agent360dk/browser-mcp",
@@ -17063,7 +17063,8 @@
     ],
     "platforms": [],
     "is_official": false,
-    "is_open_source": true
+    "is_open_source": true,
+    "star_count": 2
   },
   {
     "name": "ni-c/carddav-mcp",
@@ -57947,6 +57948,21 @@
     "is_open_source": true
   },
   {
+    "name": "simplebytes-com/hypertxt-python",
+    "url": "https://github.com/simplebytes-com/hypertxt-python",
+    "description": "Search Console research, article generation, review and publishing for AI agents.",
+    "category": "Marketing",
+    "languages": [
+      "Python"
+    ],
+    "scopes": [
+      "Cloud"
+    ],
+    "platforms": [],
+    "is_official": true,
+    "is_open_source": true
+  },
+  {
     "name": "sparrow84001/mcp-seo",
     "url": "https://github.com/sparrow84001/mcp-seo",
     "description": "SEO, AEO, GEO, local SEO and CRO auditor with framework-aware code fixes, sitemap crawling and HTTP security header inspection.",
@@ -83165,7 +83181,7 @@
     "platforms": [],
     "is_official": false,
     "is_open_source": true,
-    "star_count": 5825
+    "star_count": 5824
   },
   {
     "name": "KS-GEN-AI/confluence-mcp-server",
