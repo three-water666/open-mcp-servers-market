@@ -7072,7 +7072,7 @@
     "platforms": [],
     "is_official": false,
     "is_open_source": true,
-    "star_count": 39597
+    "star_count": 39593
   },
   {
     "name": "Agent360dk/browser-mcp",
@@ -57783,7 +57783,8 @@
     ],
     "platforms": [],
     "is_official": false,
-    "is_open_source": true
+    "is_open_source": true,
+    "star_count": 1412
   },
   {
     "name": "qaimos/storeshots-mcp",
@@ -79230,6 +79231,25 @@
     "category": "Workplace & Productivity",
     "languages": [
       "TypeScript"
+    ],
+    "scopes": [
+      "Cloud"
+    ],
+    "platforms": [
+      "macOS",
+      "Windows",
+      "Linux"
+    ],
+    "is_official": false,
+    "is_open_source": true
+  },
+  {
+    "name": "n24q02m/workspace",
+    "url": "https://github.com/n24q02m/workspace",
+    "description": "Google Workspace MCP server for Drive, Docs, Sheets, Slides, Gmail, and Calendar with per-user OAuth.",
+    "category": "Workplace & Productivity",
+    "languages": [
+      "Python"
     ],
     "scopes": [
       "Cloud"
