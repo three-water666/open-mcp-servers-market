@@ -7072,7 +7072,7 @@
     "platforms": [],
     "is_official": false,
     "is_open_source": true,
-    "star_count": 39600
+    "star_count": 39602
   },
   {
     "name": "Agent360dk/browser-mcp",
@@ -18375,7 +18375,8 @@
     ],
     "platforms": [],
     "is_official": false,
-    "is_open_source": true
+    "is_open_source": true,
+    "star_count": 4
   },
   {
     "name": "antv/mcp-server-chart",
@@ -57799,7 +57800,7 @@
     "platforms": [],
     "is_official": false,
     "is_open_source": true,
-    "star_count": 1416
+    "star_count": 1415
   },
   {
     "name": "qaimos/storeshots-mcp",
@@ -63850,6 +63851,25 @@
       "Local"
     ],
     "platforms": [],
+    "is_official": false,
+    "is_open_source": true
+  },
+  {
+    "name": "sbanthia92/second-read",
+    "url": "https://github.com/sbanthia92/second-read",
+    "description": "Reviews a draft like a careful editor: fact-checks each claim against the web with cited sources, builds the strongest counter-case, copy edits and flags unoriginal lines. Runs locally on your own Anthropic key.",
+    "category": "Research",
+    "languages": [
+      "Python"
+    ],
+    "scopes": [
+      "Local"
+    ],
+    "platforms": [
+      "macOS",
+      "Windows",
+      "Linux"
+    ],
     "is_official": false,
     "is_open_source": true
   },
@@ -84796,6 +84816,25 @@
     "name": "manueltarouca/qbt-kit",
     "url": "https://github.com/manueltarouca/qbt-kit",
     "description": "qBittorrent WebUI API: all 123 endpoints, with confirmation required on destructive operations and a read-only mode that holds through the raw call.",
+    "category": "Other Tools and Integrations",
+    "languages": [
+      "Python"
+    ],
+    "scopes": [
+      "Local"
+    ],
+    "platforms": [
+      "macOS",
+      "Windows",
+      "Linux"
+    ],
+    "is_official": false,
+    "is_open_source": true
+  },
+  {
+    "name": "andronaft/poolpro-mcp",
+    "url": "https://github.com/andronaft/poolpro-mcp",
+    "description": "Pool chemistry from a water test: doses of chlorine, acid, soda ash, baking soda, calcium, stabilizer and salt for the strength on your label, free chlorine targets by CYA, CSI and LSI water balance, and pool volume from its shape.",
     "category": "Other Tools and Integrations",
     "languages": [
       "Python"
