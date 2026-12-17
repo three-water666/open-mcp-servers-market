@@ -7072,7 +7072,7 @@
     "platforms": [],
     "is_official": false,
     "is_open_source": true,
-    "star_count": 39602
+    "star_count": 39605
   },
   {
     "name": "Agent360dk/browser-mcp",
@@ -11851,7 +11851,8 @@
       "Linux"
     ],
     "is_official": false,
-    "is_open_source": true
+    "is_open_source": true,
+    "star_count": 4121
   },
   {
     "name": "fstandhartinger/sandbox-as-a-service-mcp",
@@ -57800,7 +57801,7 @@
     "platforms": [],
     "is_official": false,
     "is_open_source": true,
-    "star_count": 1415
+    "star_count": 1416
   },
   {
     "name": "qaimos/storeshots-mcp",
@@ -69305,6 +69306,26 @@
     "name": "RafaCoelho33/web3-systemic-agent",
     "url": "https://github.com/RafaCoelho33/web3-systemic-agent",
     "description": "Autonomous Web3 security and DAO governance auditor: free EVM bytecode selector inspection, DEX token honeypot detection, and Snapshot proposal scanning, plus deep LLM audits paid via x402 on Base.",
+    "category": "Security",
+    "languages": [
+      "Python"
+    ],
+    "scopes": [
+      "Cloud",
+      "Local"
+    ],
+    "platforms": [
+      "macOS",
+      "Windows",
+      "Linux"
+    ],
+    "is_official": false,
+    "is_open_source": true
+  },
+  {
+    "name": "tomasztarlowski/mcpshield",
+    "url": "https://github.com/tomasztarlowski/mcpshield",
+    "description": "MCP tool-poisoning and prompt-injection scanner, 7-dimension A2A/MCP security conformance auditor, and 700+ live agent routing oracle.",
     "category": "Security",
     "languages": [
       "Python"
