@@ -1600,7 +1600,7 @@
     ],
     "is_official": false,
     "is_open_source": true,
-    "star_count": 2761
+    "star_count": 2760
   },
   {
     "name": "MikeyPetrillo/Agent402",
@@ -64038,7 +64038,8 @@
       "Linux"
     ],
     "is_official": false,
-    "is_open_source": true
+    "is_open_source": true,
+    "star_count": 12
   },
   {
     "name": "thinkchainai/agentinterviews_mcp",
@@ -83257,7 +83258,7 @@
     "platforms": [],
     "is_official": false,
     "is_open_source": true,
-    "star_count": 5824
+    "star_count": 5822
   },
   {
     "name": "KS-GEN-AI/confluence-mcp-server",
