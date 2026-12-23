@@ -11852,7 +11852,7 @@
     ],
     "is_official": false,
     "is_open_source": true,
-    "star_count": 4122
+    "star_count": 4123
   },
   {
     "name": "fstandhartinger/sandbox-as-a-service-mcp",
@@ -12691,6 +12691,19 @@
     "scopes": [
       "Cloud",
       "Local"
+    ],
+    "platforms": [],
+    "is_official": false,
+    "is_open_source": true
+  },
+  {
+    "name": "demondevx/praxloop",
+    "url": "https://github.com/demondevx/praxloop",
+    "description": "Free hosted remote MCP server (no API key required) that guides coding agents through planning, builds, live runtime verification, visual reviews, bug fixes, and multi-CLI quota failover.",
+    "category": "Coding Agents",
+    "languages": [],
+    "scopes": [
+      "Cloud"
     ],
     "platforms": [],
     "is_official": false,
@@ -57801,7 +57814,7 @@
     "platforms": [],
     "is_official": false,
     "is_open_source": true,
-    "star_count": 1418
+    "star_count": 1417
   },
   {
     "name": "qaimos/storeshots-mcp",
@@ -64039,7 +64052,7 @@
     ],
     "is_official": false,
     "is_open_source": true,
-    "star_count": 12
+    "star_count": 13
   },
   {
     "name": "thinkchainai/agentinterviews_mcp",
@@ -71113,7 +71126,8 @@
     ],
     "platforms": [],
     "is_official": false,
-    "is_open_source": true
+    "is_open_source": true,
+    "star_count": 4
   },
   {
     "name": "dambuchs/redact-pdf-mcp",
