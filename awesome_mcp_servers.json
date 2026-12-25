@@ -7072,7 +7072,7 @@
     "platforms": [],
     "is_official": false,
     "is_open_source": true,
-    "star_count": 39601
+    "star_count": 39603
   },
   {
     "name": "Agent360dk/browser-mcp",
@@ -65227,7 +65227,8 @@
     ],
     "platforms": [],
     "is_official": false,
-    "is_open_source": true
+    "is_open_source": true,
+    "star_count": 9
   },
   {
     "name": "idapixl/idapixl-web-research-mcp",
@@ -83242,7 +83243,8 @@
     ],
     "platforms": [],
     "is_official": false,
-    "is_open_source": true
+    "is_open_source": true,
+    "star_count": 7
   },
   {
     "name": "kj455/mcp-kibela",
@@ -83272,7 +83274,7 @@
     "platforms": [],
     "is_official": false,
     "is_open_source": true,
-    "star_count": 5822
+    "star_count": 5823
   },
   {
     "name": "KS-GEN-AI/confluence-mcp-server",
