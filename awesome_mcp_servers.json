@@ -35993,6 +35993,25 @@
     "is_open_source": true
   },
   {
+    "name": "cardinelabs/fs-sandbox-mcp",
+    "url": "https://github.com/cardinelabs/fs-sandbox-mcp",
+    "description": "Filesystem access limited to allow-listed folders: symlink-safe path checks, tamper-evident audit log, dry-run writes and undo.",
+    "category": "File Systems",
+    "languages": [
+      "TypeScript"
+    ],
+    "scopes": [
+      "Local"
+    ],
+    "platforms": [
+      "macOS",
+      "Windows",
+      "Linux"
+    ],
+    "is_official": false,
+    "is_open_source": true
+  },
+  {
     "name": "ethereaglehq/privatools-mcp",
     "url": "https://github.com/ethereaglehq/privatools-mcp",
     "description": "Privacy-first file tools: 140+ stateless PDF, image, audio, video, OCR and document operations (compress, merge, split, convert, OCR, watermark and more) via the PrivaTools API, exposed through 6 progressive-discovery tools. Local stdio via `npx -y @privatools/mcp` (optional folder allow-list) or hosted at `https://api.privatools.me/mcp`; no account needed.",
@@ -74771,6 +74790,21 @@
       "Linux"
     ],
     "is_official": false,
+    "is_open_source": true
+  },
+  {
+    "name": "johnnycapital/theredditapi-mcp",
+    "url": "https://github.com/johnnycapital/theredditapi-mcp",
+    "description": "Unofficial Reddit data as JSON: subreddit posts, threads, post and comment search, user profiles and subreddit stats. Docs search and sample rows work without a key.",
+    "category": "Social Media",
+    "languages": [
+      "TypeScript"
+    ],
+    "scopes": [
+      "Cloud"
+    ],
+    "platforms": [],
+    "is_official": true,
     "is_open_source": true
   },
   {
